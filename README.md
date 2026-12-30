@@ -34,3 +34,7 @@ The original prototype source remains in the repository for reference. It is not
 A free, independent static tool for learning needs analysis → competency mapping → intervention design → storyboarding → eLearning module and assessment. Open `/learning-studio/` on GitHub Pages. Source is under `github-pages/public/learning-studio/`; Vite copies it into the deployment.
 
 The demo uses transparently labeled rule-based templates and sample data, not a live AI model. Stage-specific prompts are available for external AI tools. All inputs are saved locally on the browser; this tool does not access the community backend. Export a markdown learning pack or interactive HTML course (not a SCORM package). Human and SME review is required before use.
+
+## Impact Studio
+
+The companion static tool at `/impact-studio/` consolidates anonymized cohort-level LMS, paired assessment, workplace performance and business KPI CSV inputs. It provides data-join and validity checks, weighted pre/post metrics, comparison-adjusted descriptive change when a comparator is supplied, explicit assumed attribution and ROI sensitivity. The sample dataset is fictional. It blocks mixed imported/sample sources and excludes incomplete or inconsistent cohorts from consolidated results. All calculations run locally in the browser; it does not access the community backend, LMS or AI API. Export a markdown report or joined CSV, and optionally copy an AI review prompt. It is a scenario calculator, not a causal or individual employee evaluation system.
